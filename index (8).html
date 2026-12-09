@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tarun Kumar Mandava</title>
+<meta name="claude:search" content="Personal portfolio website for a platform and DevOps engineer. Visitors read a summary, browse work experience, live projects shown like a status page, grouped technical skills, education and contact links. Clean black and white layout with a mint band holding a deployment pipeline diagram. Also called a developer portfolio, personal site or online CV.">
+<meta name="description" content="Tarun Kumar Mandava, Platform and DevOps Engineer in Dublin. AWS, Kubernetes, Terraform, CI/CD and Python.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, precise, an engineer who ships and runs things.
+   IDEA: the page behaves like an infrastructure status page and a deploy pipeline.
+   PICTURE: a mint band holding the pipeline from git push to live services.
+   COLOUR/TYPE: black page, white type, one mint field; Space Grotesk 700 + Inter.
+   LAYOUT: name and role first, pipeline band, then experience, live services, skills, education, contact. */
+:root{color-scheme:dark;--bg:#000000;--ink:#ffffff;--mute:#a8a8a8;--line:#2a2a2a;--mint:#b8f5d0;--mintink:light-dark(#000000,#b8f5d0);--live:#17a35a}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:700;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:28px}
+h3{font-size:20px;line-height:1.25}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--live);outline-offset:3px;border-radius:4px}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.muted{color:var(--mute)}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px max(5vw,16px);flex-wrap:wrap}
+.mark{font-family:"Space Grotesk",sans-serif;font-weight:700;text-decoration:none;font-size:18px}
+.links{display:flex;gap:4px 22px;flex-wrap:wrap}
+.links a{text-decoration:none;font-size:15px;color:var(--mute);padding:6px 0}
+.links a:hover{color:var(--ink)}
+@media(max-width:600px){nav{position:static}.links{gap:2px 16px}}
+</style>
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="mark" href="#top">Tarun Kumar Mandava</a>
+    <div class="links">
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<style>
+.hero{padding-bottom:clamp(28px,4vw,48px)}
+.hero h1{font-size:clamp(40px,7vw,76px);letter-spacing:-0.02em;max-width:14ch}
+.role{font-family:"Space Grotesk",sans-serif;font-weight:500;font-size:clamp(19px,2.2vw,24px);margin:18px 0 0}
+.lede{font-size:17px;max-width:62ch;margin:20px 0 0;color:var(--mute)}
+.meta{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:22px;font-size:15px}
+.meta span{display:inline-flex;align-items:center;gap:8px}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--live);flex:none;box-shadow:0 0 0 0 rgba(23,163,90,.5);animation:ping 2.4s ease-out infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(23,163,90,.45)}70%{box-shadow:0 0 0 8px rgba(23,163,90,0)}100%{box-shadow:0 0 0 0 rgba(23,163,90,0)}}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--ink);color:var(--ink)}
+.btn.solid{background:var(--ink);color:var(--bg)}
+.btn:hover{transform:translateY(-1px)}
+.hgrid{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px 56px;align-items:center}
+.photo{position:relative;width:clamp(200px,24vw,300px);aspect-ratio:1;border-radius:50%;background:var(--mint);display:grid;place-items:center;overflow:hidden;border:4px solid var(--bg);box-shadow:0 0 0 2px var(--ink)}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.photo span{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:clamp(56px,7vw,88px);color:#000}
+@media(max-width:760px){.hgrid{grid-template-columns:minmax(0,1fr)}.photo{order:-1;width:140px}.photo span{font-size:48px}}
+</style>
+<header class="band hero" id="top">
+  <div class="wrap hgrid">
+    <div>
+    <h1>Tarun Kumar Mandava</h1>
+    <p class="role">Platform &amp; DevOps Engineer &mdash; AWS, Kubernetes, Terraform, CI/CD, Python</p>
+    <p class="lede">I design, automate and run production infrastructure. Three years keeping AWS and Kubernetes platforms healthy at EnrichDigital, an MSc in Computing Science from Griffith College Dublin, and three live applications that I build and operate myself.</p>
+    <div class="meta">
+      <span><i class="dot" aria-hidden="true"></i>Open to Platform, DevOps and Cloud roles</span>
+      <span class="muted">Dublin, Ireland</span>
+      <span class="muted">Full right to work in Ireland</span>
+    </div>
+    <div class="cta">
+      <a class="btn solid" href="#contact">Get in touch</a>
+      <a class="btn" href="https://github.com/Tarunmandava">View GitHub</a>
+    </div>
+    </div>
+    <!-- Photo: upload a square image named photo.jpg next to index.html. Until then the initials show. -->
+    <div class="photo">
+      <span aria-hidden="true">TM</span>
+      <img src="photo.jpg" alt="Tarun Kumar Mandava" onerror="this.remove()">
+    </div>
+  </div>
+</header>
+
+<style>
+.pipe{background:var(--mint);color:#000}
+.pipe .wrap{display:grid;gap:18px}
+.pipe p{margin:0;max-width:60ch;font-size:16px}
+.pipe svg{width:100%;height:auto;display:block}
+.pipe .tall{display:none}
+.pipe text{font-family:Inter,sans-serif;font-size:14px;fill:#000}
+.pipe .t{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:16px}
+.pipe .s{font-size:12.5px;fill:#24523a}
+.flow{stroke-dasharray:6 8;animation:flow 1.6s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-28}}
+@media(max-width:700px){.pipe .wide{display:none}.pipe .tall{display:block;max-width:420px;margin:0 auto}}
+</style>
+<section class="band pipe" aria-labelledby="how">
+  <div class="wrap">
+    <h2 id="how" style="margin:0">How I ship</h2>
+    <p>Every change goes through code, review and an automated pipeline, lands on infrastructure defined in Terraform, and is watched by monitoring and alerts.</p>
+    <svg class="wide" viewBox="0 0 1100 260" role="img" aria-label="Pipeline: git push, then CI/CD with GitHub Actions and Jenkins, then Terraform, deploying to AWS EKS, Cloudflare Pages and Vercel, all watched by Prometheus and Grafana.">
+      <defs>
+        <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#000"/></marker>
+      </defs>
+      <g fill="none" stroke="#000" stroke-width="2">
+        <path class="flow" d="M178 110H232" marker-end="url(#ar)"/>
+        <path class="flow" d="M418 110H472" marker-end="url(#ar)"/>
+        <path class="flow" d="M658 110C700 110 700 40 742 40" marker-end="url(#ar)"/>
+        <path class="flow" d="M658 110H742" marker-end="url(#ar)"/>
+        <path class="flow" d="M658 110C700 110 700 180 742 180" marker-end="url(#ar)"/>
+        <path d="M80 232H1010" stroke-width="1.5" stroke-dasharray="2 5"/>
+      </g>
+      <g>
+        <rect x="20" y="78" width="158" height="64" rx="14" fill="#fff" stroke="#000" stroke-width="2"/>
+        <text class="t" x="40" y="106">git push</text><text class="s" x="40" y="128">branch, review, merge</text>
+        <rect x="236" y="78" width="182" height="64" rx="14" fill="#fff" stroke="#000" stroke-width="2"/>
+        <text class="t" x="256" y="106">CI/CD</text><text class="s" x="256" y="128">GitHub Actions, Jenkins</text>
+        <rect x="476" y="78" width="182" height="64" rx="14" fill="#000"/>
+        <text class="t" x="496" y="106" style="fill:#b8f5d0">Terraform</text><text class="s" x="496" y="128" style="fill:#d9fbe6">infrastructure as code</text>
+        <rect x="746" y="12" width="210" height="56" rx="14" fill="#fff" stroke="#000" stroke-width="2"/>
+        <text class="t" x="766" y="38">AWS EKS</text><text class="s" x="766" y="57">EC2, VPC, IAM, RDS</text>
+        <rect x="746" y="82" width="210" height="56" rx="14" fill="#fff" stroke="#000" stroke-width="2"/>
+        <text class="t" x="766" y="108">Cloudflare Pages</text><text class="s" x="766" y="127">DNS, SSL, email routing</text>
+        <rect x="746" y="152" width="210" height="56" rx="14" fill="#fff" stroke="#000" stroke-width="2"/>
+        <text class="t" x="766" y="178">Vercel</text><text class="s" x="766" y="197">serverless, Postgres</text>
+        <circle cx="938" cy="34" r="5" fill="#17a35a"/><circle cx="938" cy="104" r="5" fill="#17a35a"/><circle cx="938" cy="174" r="5" fill="#17a35a"/>
+        <rect x="380" y="218" width="340" height="30" rx="15" fill="#000"/>
+        <text x="550" y="238" text-anchor="middle" style="fill:#b8f5d0;font-size:13.5px;font-weight:600">Watched by Prometheus, Grafana, CloudWatch</text>
+      </g>
+    </svg>
+    <svg class="tall" viewBox="0 0 360 520" role="img" aria-label="Pipeline: git push, CI/CD, Terraform, then AWS EKS, Cloudflare Pages and Vercel, watched by monitoring.">
+      <defs>
+        <marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#000"/></marker>
+      </defs>
+      <g fill="none" stroke="#000" stroke-width="2">
+        <path class="flow" d="M180 70V96" marker-end="url(#ar2)"/>
+        <path class="flow" d="M180 166V192" marker-end="url(#ar2)"/>
+        <path class="flow" d="M180 262V288" marker-end="url(#ar2)"/>
+      </g>
+      <rect x="40" y="10" width="280" height="60" rx="14" fill="#fff" stroke="#000" stroke-width="2"/>
+      <text class="t" x="60" y="36">git push</text><text class="s" x="60" y="56">branch, review, merge</text>
+      <rect x="40" y="104" width="280" height="62" rx="14" fill="#fff" stroke="#000" stroke-width="2"/>
+      <text class="t" x="60" y="130">CI/CD</text><text class="s" x="60" y="150">GitHub Actions, Jenkins</text>
+      <rect x="40" y="200" width="280" height="62" rx="14" fill="#000"/>
+      <text class="t" x="60" y="226" style="fill:#b8f5d0">Terraform</text><text class="s" x="60" y="246" style="fill:#d9fbe6">infrastructure as code</text>
+      <g>
+        <rect x="20" y="296" width="320" height="48" rx="12" fill="#fff" stroke="#000" stroke-width="2"/><text class="t" x="40" y="326">AWS EKS</text><circle cx="318" cy="320" r="5" fill="#17a35a"/>
+        <rect x="20" y="352" width="320" height="48" rx="12" fill="#fff" stroke="#000" stroke-width="2"/><text class="t" x="40" y="382">Cloudflare Pages</text><circle cx="318" cy="376" r="5" fill="#17a35a"/>
+        <rect x="20" y="408" width="320" height="48" rx="12" fill="#fff" stroke="#000" stroke-width="2"/><text class="t" x="40" y="438">Vercel</text><circle cx="318" cy="432" r="5" fill="#17a35a"/>
+      </g>
+      <rect x="20" y="472" width="320" height="34" rx="17" fill="#000"/>
+      <text x="180" y="494" text-anchor="middle" style="fill:#b8f5d0;font-size:13px;font-weight:600">Watched by Prometheus, Grafana, CloudWatch</text>
+    </svg>
+  </div>
+</section>
+
+<style>
+.jobs{display:grid;gap:0}
+.job{display:grid;grid-template-columns:220px minmax(0,1fr);gap:8px 40px;padding:28px 0;border-top:1px solid var(--line)}
+.job:last-child{border-bottom:1px solid var(--line)}
+.when{font-family:"Space Grotesk",sans-serif;font-weight:500;white-space:nowrap}
+.org{color:var(--mute);margin:4px 0 12px}
+ul.pts{margin:0;padding-left:1.1em;max-width:72ch}
+ul.pts li{margin:6px 0}
+@media(max-width:700px){.job{grid-template-columns:minmax(0,1fr);gap:4px}}
+</style>
+<section class="band" id="experience" aria-labelledby="exp-h">
+  <div class="wrap">
+    <h2 id="exp-h">Experience</h2>
+    <div class="jobs">
+      <article class="job">
+        <div class="when">Apr 2024 &ndash; Jan 2025</div>
+        <div>
+          <h3>Platform Engineer</h3>
+          <p class="org">EnrichDigital Tech Solutions, Bengaluru</p>
+          <ul class="pts">
+            <li>Provisioned and maintained production AWS infrastructure (EC2, EKS, VPC, IAM, S3, RDS) with reusable Terraform modules.</li>
+            <li>Operated Kubernetes (EKS) clusters: scaling, version upgrades, security hardening and rolling deployments.</li>
+            <li>Built CI/CD pipelines for infrastructure and applications across development, staging and production.</li>
+            <li>Managed load balancers, Auto Scaling Groups, Route 53, CloudFront and SSL/TLS certificates.</li>
+            <li>Set up monitoring, logging and alerting, and led root-cause analysis of production incidents.</li>
+            <li>Cut cloud cost through right-sizing and cleanup, and wrote runbooks and Python/Bash automation.</li>
+          </ul>
+        </div>
+      </article>
+      <article class="job">
+        <div class="when">Nov 2021 &ndash; Apr 2024</div>
+        <div>
+          <h3>Associate Software Engineer</h3>
+          <p class="org">EnrichDigital Tech Solutions, Bengaluru</p>
+          <ul class="pts">
+            <li>Maintained and improved CI/CD pipelines for build, test and deployment.</li>
+            <li>Administered Linux servers and containerised applications with Docker.</li>
+            <li>Supported provisioning with Infrastructure as Code and wrote Python and Bash automation.</li>
+            <li>Took part in production support, incident troubleshooting and root-cause analysis.</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+.status{border:2px solid var(--ink);border-radius:18px;overflow:hidden}
+.sbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:16px 22px;background:var(--mint);color:#000;font-weight:600}
+.sbar span{display:inline-flex;align-items:center;gap:10px}
+.svc{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 24px;padding:24px 22px;border-top:1px solid var(--line)}
+.svc:first-of-type{border-top:0}
+.svc p{margin:6px 0 0;max-width:70ch}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.tags span{font-size:13px;padding:3px 10px;border-radius:999px;border:1px solid var(--line)}
+.state{display:flex;flex-direction:column;align-items:flex-end;gap:8px;text-align:right}
+.pill{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;white-space:nowrap}
+.pill.build .dot{background:#9a9a9a;animation:none;box-shadow:none}
+.state a{font-size:14px;white-space:nowrap}
+@media(max-width:640px){.svc{grid-template-columns:minmax(0,1fr)}.state{flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:flex-start;gap:8px 16px;text-align:left}}
+</style>
+<section class="band" id="projects" aria-labelledby="proj-h" style="padding-top:0">
+  <div class="wrap">
+    <h2 id="proj-h">Projects I run</h2>
+    <div class="status">
+      <div class="sbar"><span><i class="dot" aria-hidden="true"></i>3 services live in production</span><span style="font-weight:500">Built, deployed and operated by me</span></div>
+      <div id="svcs"></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:0 40px}
+.sk{padding:18px 0;border-top:1px solid var(--line)}
+.sk h3{font-size:17px;margin-bottom:6px}
+.sk p{margin:0;color:var(--mute);font-size:15px}
+</style>
+<section class="band" id="skills" aria-labelledby="sk-h" style="padding-top:0">
+  <div class="wrap">
+    <h2 id="sk-h">Skills</h2>
+    <div class="skills" id="skl"></div>
+  </div>
+</section>
+
+<style>
+.edu{background:var(--mint);color:#000}
+.edu .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 56px;align-items:start}
+.edu h2{margin-bottom:12px}
+.edu p{margin:0 0 10px;max-width:60ch;opacity:.85}
+.edu .deg{font-family:"Space Grotesk",sans-serif;font-size:24px;font-weight:700;margin:0 0 4px;opacity:1}
+@media(max-width:760px){.edu .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band edu" aria-labelledby="edu-h">
+  <div class="wrap">
+    <div>
+      <h2 id="edu-h">Education</h2>
+      <p class="deg">MSc in Computing Science</p>
+      <p>Griffith College Dublin, 2026</p>
+    </div>
+    <div>
+      <p><strong>Modules:</strong> Cloud Computing, Distributed Systems, Software Engineering, Databases, Operating Systems, Algorithms and Data Structures.</p>
+      <p><strong>Thesis:</strong> Student Abroad Service, a full-stack Android app that helps international students settle in, now running live.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px 56px;align-items:end}
+.contact p{margin:0;max-width:52ch;color:var(--mute);font-size:17px}
+.clist{display:grid;gap:0}
+.clist a,.clist div{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-top:1px solid var(--line);text-decoration:none}
+.clist a:last-child{border-bottom:1px solid var(--line)}
+.clist b{font-weight:600}
+.clist span{color:var(--mute);overflow-wrap:anywhere;text-align:right}
+.copy{font:inherit;font-size:13px;font-weight:600;border:1px solid var(--ink);background:none;color:var(--ink);border-radius:999px;padding:4px 12px;min-height:32px;cursor:pointer;margin-left:10px}
+footer{padding:28px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:760px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band contact" id="contact" aria-labelledby="ct-h">
+  <div class="wrap">
+    <div>
+      <h2 id="ct-h">Let's talk</h2>
+      <p>I'm looking for Platform, DevOps and Cloud Engineering roles in Ireland. The quickest way to reach me is email.</p>
+    </div>
+    <div class="clist">
+      <div><b>Email</b><span>tarunman999@gmail.com<button class="copy" id="cp" type="button">Copy</button></span></div>
+      <a href="tel:+353892767899"><b>Phone</b><span>+353 892767899</span></a>
+      <a href="https://linkedin.com/in/tarun-kumar-mandava-7a42a6221"><b>LinkedIn</b><span>tarun-kumar-mandava</span></a>
+      <a href="https://github.com/Tarunmandava"><b>GitHub</b><span>Tarunmandava</span></a>
+    </div>
+  </div>
+</section>
+<footer><div class="wrap"><span>Tarun Kumar Mandava</span><span>Dublin, Ireland</span></div></footer>
+
+<script>
+{
+const svcs=[
+ {n:'DealsIreland',s:'live',u:'https://dealsireland.com',ul:'dealsireland.com',d:'Year-round deals site for Irish retailers, shown by the visitor’s location. Hosted on Cloudflare Pages with automatic deploys from GitHub, moved from Netlify to its own domain, and updated daily by scheduled GitHub Actions jobs. Terraform, monitoring and a runbook are in progress.',t:['Cloudflare','GitHub Actions','Terraform','Python']},
+ {n:'VerifyLog',s:'live',u:'https://verifylog.vercel.app',ul:'verifylog.vercel.app',d:'AI-native civic incident platform that I run end to end. About 30 seconds from commit to production, pooled Postgres, Gemini-powered moderation, audit logging and region choice for data residency. I have fixed connection-pool exhaustion and API rate-limit cascades in production.',t:['Next.js','Vercel','Supabase','Prisma','Gemini API']},
+ {n:'Student Abroad Service',s:'live',u:'http://myprojectwork.live/AbroadServiceApp/',ul:'myprojectwork.live',d:'MSc thesis. Android app linking international students with verified senior students for airport pickup, housing, chat and campus navigation. 25 PHP REST APIs, a 9-table MySQL database with role-based access, and on-device OCR ID scanning.',t:['Android','Java','PHP','MySQL','ML Kit']},
+ {n:'Ireland IT Jobs Digest',s:'build',u:'https://github.com/Tarunmandava/ireland-it-news',ul:'Source on GitHub',d:'Python service that gathers IT job openings and tech news from across Ireland and emails a digest every morning at 8, running on a GitHub Actions schedule.',t:['Python','GitHub Actions']},
+ {n:'Jarvis',s:'build',u:'https://github.com/Tarunmandava/jarvis',ul:'Source on GitHub',d:'Python voice assistant with wake-word detection, speech-to-text, text-to-speech and the Claude API with web search.',t:['Python','Claude API']}
+];
+const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('svcs').innerHTML=svcs.map(p=>`<article class="svc"><div><h3>${esc(p.n)}</h3><p>${esc(p.d)}</p><div class="tags">${p.t.map(x=>`<span>${esc(x)}</span>`).join('')}</div></div><div class="state"><span class="pill ${p.s}"><i class="dot" aria-hidden="true"></i>${p.s==='live'?'Live':'Side project'}</span><a href="${esc(p.u)}">${esc(p.ul)}</a></div></article>`).join('');
+
+const skl=[
+ ['Cloud','AWS (EC2, EKS, VPC, IAM, S3, RDS, ALB, Auto Scaling, Route 53, CloudFront, CloudWatch), Cloudflare, Vercel'],
+ ['Infrastructure as code','Terraform (reusable modules, AWS and Cloudflare providers), Ansible'],
+ ['Containers','Kubernetes (EKS), Docker, Docker Compose, Helm, Podman'],
+ ['CI/CD','GitHub Actions, Jenkins, GitLab CI, pipeline-as-code, scheduled workflows'],
+ ['Monitoring and reliability','Prometheus, Grafana, CloudWatch, alerting, incident response, root-cause analysis, runbooks'],
+ ['Security','IAM, security groups, RBAC, secrets management, Trivy image scanning, audit logging'],
+ ['Languages','Python, Bash, SQL, TypeScript, JavaScript, Java, PHP'],
+ ['Data','PostgreSQL, pgbouncer, MySQL, Amazon RDS, Prisma'],
+ ['AI and LLMs','Gemini API, Claude API, prompt engineering, RAG pipelines'],
+ ['Systems and practice','Linux (Ubuntu, CentOS), Git, Agile, Next.js, React, Android']
+];
+document.getElementById('skl').innerHTML=skl.map(([h,p])=>`<div class="sk"><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`).join('');
+
+const cp=document.getElementById('cp');
+cp.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('tarunman999@gmail.com');cp.textContent='Copied'}catch(e){cp.textContent='Select and copy'}setTimeout(()=>cp.textContent='Copy',2000)});
+}
+</script>
+</body>
+</html>
